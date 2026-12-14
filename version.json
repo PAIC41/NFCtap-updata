@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "2.0.1",
+  "versionCode": 8,
+  "versionName": "2.0.0",
   "url": "https://drive.uc.cn/s/9e46371caff14?public=1",
-  "notes": "2.0.1：启用 R8 优化，安装包从 44MB 缩减至约 6MB；新增启动版本校验；新增 COUI 风格应用图标。",
+  "notes": "1",
   "force": true
 }
