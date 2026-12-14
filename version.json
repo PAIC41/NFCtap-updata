@@ -1,0 +1,7 @@
+{
+  "versionCode": 6,
+  "versionName": "1.5",
+  "url": "https://example.com/请把这里换成你的网盘分享链接",
+  "notes": "首次接入远程更新检查。",
+  "force": false
+}
