@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "2.0.0",
   "url": "https://example.com/REPLACE_WITH_YOUR_PAN_LINK",
-  "notes": "内置松园田径场、松园体育馆、兰园食堂三个场地数据，默认松园田径场阳光跑；新增场地快捷按钮与底部版本号显示。",
+  "notes": "2.0.0 全新视觉：COUI 风格多页界面（主页/日志/设置）、状态条件卡、场地管理与日志记录、深色模式。应用名改为 NFCTap。",
   "force": false
 }
