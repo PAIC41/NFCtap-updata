@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "url": "https://example.com/测试用链接-请替换成你的网盘地址",
-  "notes": "这是一次更新推送测试，用来验证弹窗是否正常。",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "url": "https://example.com/REPLACE_WITH_YOUR_PAN_LINK",
+  "notes": "首次接入远程更新检查。",
   "force": false
 }
