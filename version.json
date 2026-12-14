@@ -2,6 +2,6 @@
   "versionCode": 7,
   "versionName": "1.6",
   "url": "https://example.com/REPLACE_WITH_YOUR_PAN_LINK",
-  "notes": "内置松园田径场、松园体育馆两个场地数据，默认松园田径场阳光跑；底部新增场地快捷按钮与版本号显示。",
+  "notes": "内置松园田径场、松园体育馆、兰园食堂三个场地数据，默认松园田径场阳光跑；新增场地快捷按钮与底部版本号显示。",
   "force": false
 }
