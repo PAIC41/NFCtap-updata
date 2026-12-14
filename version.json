@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.0.0",
-  "url": "https://example.com/REPLACE_WITH_YOUR_PAN_LINK",
-  "notes": "2.0.0 全新视觉：COUI 风格多页界面（主页/日志/设置）、状态条件卡、场地管理与日志记录、深色模式。应用名改为 NFCTap。",
+  "versionCode": 9,
+  "versionName": "2.0.1",
+  "url": "https://drive.uc.cn/s/9e46371caff14?public=1",
+  "notes": "2.0.1：启用 R8 优化，安装包从 44MB 缩减至约 6MB；新增启动版本校验；新增 COUI 风格应用图标。",
   "force": true
 }
