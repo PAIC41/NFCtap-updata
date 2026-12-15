@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.0.0",
+  "versionCode": 9,
+  "versionName": "2.0.2",
   "url": "https://drive.uc.cn/s/9e46371caff14?public=1",
-  "notes": "",
+  "notes": "优化了UI 动效，提升稳定性，缩小应用体积",
   "force": true
 }
